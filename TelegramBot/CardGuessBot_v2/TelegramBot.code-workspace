@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "Cancer MS",
+			"path": "../Arduino_Projects/Cancer MS"
+		}
+	],
+	"settings": {}
+}

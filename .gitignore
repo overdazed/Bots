@@ -1,0 +1,9 @@
+.env
+.env.*
+**/.env
+**/.env.*
+SECRET_KEY.txt**/Secret/
+*.zip
+**/.env*
+**/Secret/
+*.zip
